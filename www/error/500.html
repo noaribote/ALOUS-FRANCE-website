@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr-FR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erreur 500</title>
+    <style>
+      body {overflow: hidden; pointer-events: none; user-select: none; background: white; height: 100vh;text-transform: uppercase; font-family: Arial, Helvetica, sans-serif;}
+      img, video {position: fixed; bottom: 0; left: 0; height: auto; width: 270px; display: block;}
+      a { color: black; text-decoration: underline; pointer-events: all !important; } a:hover { cursor: pointer; text-decoration: none; color: rgba(0, 0, 0, 0.692); }
+      .FlexCenter {display: flex;align-items: center;justify-content: center;flex-direction: column;}
+      .errorcode {font-weight: 900;font-size: 120px;}
+      .error {font-size: 23px;margin-top: -25px;font-weight: auto;}
+      .output {font-weight: 0;font-size: 13px;text-transform:none;padding: 5px; text-align: center;}
+      @media screen and (max-width:847px) { video{ display: none; } }
+    </style>
+<meta name="color-scheme" content="light">
+</head>
+<body>
+  <div class="FlexCenter">
+    <h1 class="FlexCenter">
+      <span class="errorcode">500</span>
+      <span class="error">erreur</span>
+    </h1>
+    <p class="output">
+      Une erreur s'est produite. Veuillez réessayer ultérieurement.
+      <br><a href="https://www.alous.fr/">Retourner sur le site</a> ou <a href="https://www.alous.fr/documents#report">Signaler le problème</a>
+    </p>
+    <div style="background: rgba(128, 128, 128, 0.123); width: 275px; height: 275px; border-radius: 4px;"></div>
+  </div>
+<video style="filter: grayscale(60%);" src="https://alous.fr/error/data/b1.mp4" muted autoplay loop></video>
+</body>
+</html>

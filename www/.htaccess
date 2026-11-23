@@ -1,0 +1,36 @@
+# Errors
+ErrorDocument 400 /error/400.html
+ErrorDocument 401 /error/401.html
+ErrorDocument 403 /error/403.html
+ErrorDocument 404 /error/404.html
+ErrorDocument 500 /error/500.html
+ErrorDocument 502 /error/502.html
+ErrorDocument 503 /error/503.html
+ErrorDocument 504 /error/504.html
+
+# Needs
+Redirect permanent /dev-book https://www.alous.fr/db/html/private/devbook
+Redirect permanent /noachidxmb https://www.noachidxmb.xyz/
+Redirect permanent /statuts https://www.noachidxmb.xyz/documents#status
+Redirect permanent /google https://share.google/FaFgUbn3xybOeFhGS
+Redirect permanent /rtaissa https://www.alous.fr/profil/rtaissa
+Redirect permanent /carte-de-visite https://www.alous.fr/db/content/document/Carte-De-Visite_Recto-Verso_2026-04-08.pdf
+Redirect permanent /qr https://www.alous.fr/db/content/image/qr
+
+RewriteEngine On
+
+# HTTP -> HTTPS
+RewriteCond %{ENV:HTTPS} !on
+RewriteRule (.*) https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# /exemple -> /exemple.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^([^\.]+)$ $1.php [NC,L]
+
+RewriteCond %{QUERY_STRING} (\<|%3C).*script.*(\>|%3E) [NC,OR]
+RewriteCond %{QUERY_STRING} GLOBALS(=|\[|\%[0-9A-Z]{0,2}) [OR]
+RewriteCond %{QUERY_STRING} _REQUEST(=|\[|\%[0-9A-Z]{0,2})
+RewriteRule ^(.*)$ index.php [F,L]
+
+# Denieds
+Require all granted

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr-FR">
+<head>
+  <meta charset="UTF-8">
+  <title>Widget 002</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: transparent;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    a {
+        position: absolute;
+        top: 0;
+        left: 0;
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+    }
+
+    .widget {        
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .C1 {
+        background: #006eff;
+        width: 25px;
+        height: 50px;
+        border-top-left-radius: 30px;
+        border-top-right-radius: 30px;
+        border-bottom-left-radius: 30px;
+        border-bottom-right-radius: 0;
+        transform: rotate(30deg) scale(1);
+        position: relative;
+    }
+
+    .C2 {
+        background: #006eff;
+        width: 25px;
+        height: 50px;
+        border-top-left-radius: 0;
+        border-top-right-radius: 30px;
+        border-bottom-left-radius: 30px;
+        border-bottom-right-radius: 30px;
+        transform: rotate(30deg) scale(0.9);
+        position: relative;
+    }
+
+    .markName {
+        position: relative;
+        left: 15px;
+        color: black;
+    } .markName h1 {
+        padding: 0;
+        margin: 0;
+    } .markName h6 {
+        padding: 0;
+        margin: 0;
+        position: relative;
+        bottom: 5px;
+        left: -10px;
+    }
+
+    @media screen and (max-width:230px) {
+        a .widget {
+            transform: scale(0.8);
+        }
+    }
+  </style>
+</head>
+<body>
+    <a href="../../index?page=home" target="_blank">
+        <div class="widget FlexCenter2">
+            <div class="C1"></div>
+            <div class="C2"></div>
+        </div>
+        <div class="markName">
+            <h1>Alous</h1>
+            <h6>Développé par</h6>
+        </div>
+    </a>
+</body>
+</html>
