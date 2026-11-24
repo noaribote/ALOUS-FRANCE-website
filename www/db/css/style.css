@@ -1,0 +1,76 @@
+/* palette test
+bleu: #284B63
+gris: #D9D9D9
+blanc: #FFFFFF
+blanc2: #ebebeb
+noir: #353535
+vert: #3C6E71
+*/
+@import url('source/keyframes.css');
+
+:root {
+    --coloredButtons: #f9fafb;
+    --how120: 120px;
+    --colorBG: #f4f6f9;
+    --colorNV: rgb(3, 14, 44);
+    --colorNVBTNS: #1f2843; /* rgba(255, 255, 255, 0.11) */
+    --colorFTR: #284B63; /* #0954b8 */
+    --colorHover: #eef2ff;
+    --colorValideGreenContent: #0B7B3C;
+    --colorMidOrangeContent: rgb(255, 187, 0);
+    --lightBLUE: #006eff;
+    --FOOTERheight: 600px;
+    --thisPADDINGA: 20px;
+    --greatGREY: #e9e9ed;
+    --popopupMODALPrimary: rgba(1, 24, 43, 0.384);
+    --boxshadowOFFICIAL: 0 15px 40px rgba(0,0,0,0.06);
+    --textshadowOFFICIAL: -1px -1px 0 black, 1px -1px 0 black, -1px 1px 0 black, 1px 1px 0 black;
+}
+
+body {
+    height: 100vh;
+    background: var(--colorBG);
+    background-color: var(--colorBG);
+    padding: 0; margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+}
+
+main:not(.classpopupDaleteDef main) {
+    width: 100%;
+    height: calc(100% - var(--how120));
+    position: relative;
+    top: var(--how120);
+    left: 0;
+}
+
+#section_loading {
+    display: block;
+}
+
+#section_loaded {
+    display: none;
+}
+
+.FlexCenter, .FlexCenter2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+} .FlexCenter { flex-direction: column; }
+
+.classCommune {
+    width: 70%; height: auto;
+    box-shadow: var(--boxshadowOFFICIAL);
+    background: white;
+    padding: 20px; margin: 0;
+    border-radius: 14px;
+}
+
+@media screen and (max-width:1520px) { .classCommune { width: 90%; } }
+@media screen and (max-width:865px) {
+    .classCommune {
+        width: 82%;
+        box-shadow: none;
+        background: transparent;
+    } 
+}

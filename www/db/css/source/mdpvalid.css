@@ -1,0 +1,34 @@
+@keyframes appearMDPVALID {
+    0% { opacity: 0; transform: translateY(-100px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+@keyframes disappearMDPVALID {
+    0% { opacity: 1; transform: translateY(0); }
+    100% { opacity: 0; transform: translateY(-100px); }
+}
+
+#mdpVALID, #ToDeleteAccount {
+    display: none;
+}
+
+.POPmdpVALID {
+    position: fixed;
+    width: 100%; height: 100%;
+    background-color: var(--popopupMODALPrimary);
+    z-index: 999 !important;
+}
+
+.POPmdpVALID div:not(.err, .password_container_eye) {
+    transform: translateY(-100px);
+    border: 5px solid white;
+    padding: 20px; margin: 20px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: var(--boxshadowOFFICIAL);
+    color: black;
+    position: relative;
+    animation: appearMDPVALID 0.8s forwards;
+    max-width: 280px;
+}
+
+.POPmdpVALID form { width: 100%; }

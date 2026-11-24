@@ -1,0 +1,190 @@
+.containerDevis {
+    position: relative;
+    border-radius: 20px;
+    box-shadow: var(--boxshadowOFFICIAL);
+    border: 5px solid white;
+    background: white;
+    padding: 20px; margin: 10px;
+    height: calc(var(--heightOfContent) - (var(--defLargeNumerotation) * 2));
+    width: calc(100% - (var(--defLargeNumerotation) * 2) - (5px * 2));
+}
+
+.containerDevis.disabledItem {
+    pointer-events: none;
+    user-select: none;
+    filter: grayscale(100);
+    opacity: 40%;
+}
+
+.ThereIsNoDevis {
+    height: calc(var(--heightOfContent) - (var(--defLargeNumerotation) * 2)) !important;
+}
+
+.ThereIsNoDevis *:not(.noDevisThere, .noDevisThere *) {
+    display: none !important;
+}
+.noDevisThere a {
+    color: var(--colorNV);
+    text-decoration: underline;
+} .noDevisThere a:hover { text-decoration: none; opacity: 60%; }
+
+
+
+
+
+.containerInfosDevisExtract {
+    display: flex;
+    align-items: center;
+} .containerInfosDevisExtract p {
+    margin: 0 10px;
+}
+
+.containerDevis p:not(.containerDevis .containerInfosDevisExtract p) {
+    margin: 7px 10px;
+}
+
+.InfoGraphicsLayouts { display: none; margin-left: 20px; }
+.InfoGraphicsLayouts.displayFlexToDISPLAYED { display: inline-flex; }
+
+#hrNotDeletedResponsiveDEvis_Acted { opacity: 30%; }
+
+.containerBTNsDevis {
+    position: absolute;
+    bottom: 20px; right: 20px;
+}
+
+.containerBTNsDevis button {
+    width: 200px; height: 45px;
+    border: 2px solid transparent;
+    border-radius: 25px;
+    transition: 0.2s ease-in-out;
+    background: var(--greatGREY);
+    color: black;
+    text-align: center;
+    position: relative;
+    bottom: 0; right: 0;
+    margin: 0 10px;
+} .containerBTNsDevis button.todelete {
+    background-color: red;
+    color: white;
+} .containerBTNsDevis button:hover {
+    cursor: pointer;
+    border: 2px solid var(--lightBLUE);
+}
+
+
+
+
+
+
+
+.devisContainerTableau {
+    width: 100%; max-height: 400px;
+    border-radius: 7px;
+    overflow: hidden;
+    margin-top: 25px;
+}
+
+.devisContainerTableau table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.devisContainerTableau thead {
+    background-color: var(--greatGREY);
+}
+
+.devisContainerTableau tbody {
+    max-height: 200px;
+    overflow: auto;
+    display: block;
+}
+
+.devisContainerTableau thead,
+.devisContainerTableau tbody tr {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+}
+
+.devisContainerTableau th, td {
+    padding: 14px 16px;
+    text-align: left;
+}
+
+.devisContainerTableau th {
+    font-weight: 600;
+    color: #333;
+}
+
+.devisContainerTableau tbody tr {
+    border-top: 1px solid #eee;
+}
+
+.devisContainerTableau tbody tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+.devisContainerTableau .textR {
+    text-align: right;
+}
+
+.devisContainerTableau .summary {
+    padding: 20px;
+    border-top: 1px solid #eee;
+}
+
+.devisContainerTableau .summaryrow {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    color: #555;
+}
+
+.devisContainerTableau .summaryrow.total {
+    font-weight: bold;
+    font-size: 18px;
+    margin-top: 10px;
+    color: #000;
+}
+
+.devisContainerTableau .divider {
+    height: 1px;
+    background: #ddd;
+    margin: 10px 0;
+}
+
+@media screen and (max-width: 865px) {
+    #s2MarkedArea { height: auto !important; }
+    #responsiveToDeltedRN { display: none; }
+    .containerBTNsDevis {
+        margin-top: 30px;
+        position: relative;
+        bottom: 0; right: 0;
+    }
+    .containerDevis { height: auto; }
+}
+
+@media screen and (max-width: 570px) { .containerInfosDevisExtract { flex-direction: column; align-items: flex-start; } }
+
+@media screen and (max-width: 550px) {
+    .containerBTNsDevis {
+        flex-direction: column;
+    } .containerBTNsDevis button { margin: 5px 0; }
+
+
+    .devisContainerTableau {
+        overflow: auto;
+    }
+    .devisContainerTableau table {
+        width: 500px;
+    }
+    .devisContainerTableau * {
+        display: auto;
+    }
+}
+
+@media screen and (max-width: 506px) { .InfoGraphicsLayouts { margin: 0; } }
+@media screen and (max-width: 420px) { .containerInfosDevisExtract p { margin: 0; } }
+@media screen and (max-width: 400px) { .summary span { font-size: 12px; } }
+@media screen and (max-width: 396px) { .containerInfosDevisExtract { transform: scale(0.8); width: 120%; left: -10%; } }

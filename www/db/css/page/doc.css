@@ -1,0 +1,155 @@
+@import url('../source/articlesMAIN.css');
+
+.doc { display: none; }
+.doc.active { display: block; }
+#content { top: 0 !important; }
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--colorBG);
+    color: var(--colorNV);
+}
+
+header {
+    background: var(--colorNV);
+    color: white;
+    padding: 24px 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .TitlePageName {
+    color: white;
+    font-weight: 700;
+    font-size: 22px;
+    background: none;
+    text-decoration: none;
+    border: none;
+} header .TitlePageName:hover { cursor: pointer; }
+
+header nav button {
+    color: #cbd5e1;
+    margin-left: 20px;
+    text-decoration: none;
+    background: none;
+    border: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+header nav button:hover {
+    color: white;
+    cursor: pointer;
+}
+
+#CloseNavbarDOC {
+    display: none;
+    position: absolute;
+    top: 0; right: 40px;
+    font-size: 30px;
+    width: 50px; height: 50px;
+    color: var(--greatGREY);
+    opacity: 60%;
+}
+
+#displayONLYresponsiveDOC {
+    display: none;
+    text-align: center;
+    font-size: 11px;
+    color: white;
+    opacity: 40%;
+    position: absolute;
+    bottom: 200px;
+}
+
+.responsivenavbarDOC {
+    color: white;
+    display: none;
+    font-size: 30px;
+    background: none;
+    border: none;
+}
+
+.responsivenavbarDOC:hover, #CloseNavbarDOC:hover { cursor: pointer; }
+
+.hero {
+    text-align: center;
+    background: linear-gradient(to right, var(--colorNV), var(--colorFTR));
+    color: white;
+    border-radius: 20px;
+    box-shadow: var(--boxshadowOFFICIAL);
+    padding: 80px 48px; margin-bottom: 80px;
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 16px;
+}
+
+.hero p {
+    font-size: 18px;
+    opacity: 0.85;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 48px;
+}
+
+.important_changeCLSBTN {
+    all: unset;
+    color: var(--colorNV) !important;
+    text-decoration: underline !important;
+    font-size: 18px;
+} .important_changeCLSBTN:hover {
+    cursor: pointer;
+    text-decoration: none !important;
+    opacity: 60%;
+}
+
+footer {
+    position: relative;
+    bottom: 0;
+    text-align: center;
+    padding: 40px;
+}
+
+footer span {
+    color: #64748b;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+     .responsivenavbarDOC, #CloseNavbarDOC {
+        display: block;
+     }
+     #displayONLYresponsiveDOC { display: flex; }
+     header nav {
+        display: none;
+     }
+     nav {
+        position: fixed;
+        top: 0; right: 0;
+        width: 100%; height: 100%;
+        background: var(--colorNV);
+        z-index: 999 !important;
+        display: flex;
+        flex-direction: column;
+        padding-top: 200px;
+     }
+    header nav button {
+        color: #cbd5e1;
+        margin: 20px auto;
+        font-size: 24px;
+        transition: 0.2s;
+    }
+}
+
+@media screen and (max-width:425px) {
+    .container { padding: 0 5%; }
+}
+
+@media screen and (max-width: 340px) {
+    #deletedItem2759 { display: none; }
+}

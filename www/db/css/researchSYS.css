@@ -1,0 +1,51 @@
+#searchbarElementsSCRIPTS {
+  border-radius: 15px;
+  width: calc(100% / 3);
+  min-width: 220px;
+  outline: none;
+  position: absolute;
+  left: 0;
+  font-size: 14px;
+  transition: 0.2s ease;
+  border: 1px solid #d1d5db;
+  background: var(--coloredButtons);
+  padding: 13px 15px;
+}
+
+.searchselectElements {
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+
+.searchselectElements select {
+  border-radius: 15px;
+  width: 140px;
+  font-size: 14px;
+  transition: 0.2s ease;
+  border: 1px solid #d1d5db;
+  background: var(--coloredButtons);
+  padding: 13px 15px;
+  overflow-y: auto;
+}
+.searchselectElements select:hover { cursor: pointer; }
+.searchselectElements select:focus, #searchbarElementsSCRIPTS:focus {
+  border-color: #2563eb;
+  outline: none;
+  background: white;
+}
+.searchselectElements select option {
+  padding: 10px;
+}
+.searchselectElements select option i {
+  color: var(--colorNV);
+}
+
+@media screen and (max-width:950px) {
+
+  #searchbarElementsSCRIPTS, .searchselectElements {
+      position: relative;
+  }
+  .searchselectElements { margin-top: 15px; }
+
+}

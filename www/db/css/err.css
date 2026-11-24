@@ -1,0 +1,42 @@
+.err {
+    display: none;
+    color: red;
+    padding: 7px;
+    background: rgba(255, 0, 0, 0.070);
+    border-radius: 7px;
+    margin: 10px 0;
+    width: calc(100% - calc(7px * 2)) !important;
+    height: auto !important;
+}
+
+p.err {
+    display: flex;
+    color: red;
+    padding: 7px;
+    background: rgba(255, 0, 0, 0.070);
+    border-radius: 7px;
+    margin: 10px 0;
+    width: calc(100% - calc(7px * 2)) !important;
+    height: auto !important;
+}
+
+p.success {
+    color: green;
+    padding: 7px;
+    background: rgba(9, 255, 0, 0.07);
+    border-radius: 7px;
+    margin: 10px 0;
+    width: calc(100% - calc(7px * 2)) !important;
+    height: auto !important;
+}
+
+p.info {
+    color: orange;
+    padding: 7px;
+    background: rgba(255, 166, 0, 0.07);
+    border-radius: 7px;
+    margin: 10px 0;
+    width: calc(100% - calc(7px * 2)) !important;
+    height: auto !important;
+}
+
