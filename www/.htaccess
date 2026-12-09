@@ -9,7 +9,6 @@ ErrorDocument 503 /error/503.html
 ErrorDocument 504 /error/504.html
 
 # Needs
-Redirect permanent /dev-book https://www.alous.fr/db/html/private/devbook
 Redirect permanent /noachidxmb https://www.noachidxmb.xyz/
 Redirect permanent /statuts https://www.noachidxmb.xyz/documents#status
 Redirect permanent /google https://share.google/FaFgUbn3xybOeFhGS
