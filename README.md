@@ -2,7 +2,7 @@
 
 # 🌐 ALOUS FRANCE
 
-**Application web & espace client d’ALОUS FRANCE : présentation des services numériques, actualités, générateur de devis et gestion de compte.**
+**Site web de l'entreprise d'ALOUS FRANCE : Développement WEB, Assistance, Maintenance | Devis Gratuits & Automatiques.**
 
 ![PHP](https://img.shields.io/badge/PHP-8%2B-777BB4)
 ![Base de données](https://img.shields.io/badge/base%20de%20donn%C3%A9es-MySQL-4479A1)
